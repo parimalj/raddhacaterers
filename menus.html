@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menus | 900+ Pure Veg Dishes &amp; Live Counters | Raddha Caterers Surat</title>
+  <meta name="description" content="Explore Raddha Caterers' full menu: welcome drinks, starters, soups, chaat, Surti farsan, live counters, Gujarati, Kathiyawadi, Punjabi, rice, breads, sweets and desserts." />
+  <meta name="theme-color" content="#4a0b0e" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Raddha Caterers Menu Book" />
+  <meta property="og:description" content="Search 900+ vegetarian dishes and live counters — Jain options available." />
+  <meta property="og:image" content="./assets/images/og-image.jpg" />
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body data-page="menus">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero" style="--bg:url('./assets/images/food/buffet-live-counter.jpg')">
+      <div class="container">
+        <div class="crumbs"><a href="./index.html">Home</a> / Menus</div>
+        <h1>The Raddha <em>menu book</em></h1>
+        <p><span data-stat="dishes">0</span> pure-vegetarian dishes across 15 sections. Pick your favourites within your package — or search for the dish your family always asks for.</p>
+        <div class="flex-wrap-gap mt-2" style="justify-content:center">
+          <a class="btn btn--gold" href="./assets/raddha-caterers-menu-book.pdf" download><span data-icon="download"></span>Download PDF menu book</a>
+          <a class="btn btn--ghost-light" href="./packages.html">Packages &amp; prices</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="menu-explorer">
+      <div class="menu-toolbar">
+        <div class="container">
+          <div class="menu-search">
+            <label class="search-field">
+              <span class="sr-only">Search dishes</span>
+              <span data-icon="search"></span>
+              <input id="menu-search" type="search" placeholder="Search dishes — e.g. undhiyu, dosa, rasmalai" autocomplete="off" />
+            </label>
+            <div class="pill-row">
+            <button class="filter-pill" type="button" data-filter="chef" aria-pressed="false">★ Chef's Special</button>
+            <button class="filter-pill" type="button" data-filter="jain" aria-pressed="false">Jain available</button>
+            <button class="filter-pill" type="button" data-filter="farali" aria-pressed="false">Farali</button>
+            <button class="filter-pill" type="button" data-filter="live" aria-pressed="false">Live counters</button>
+            </div>
+          </div>
+          <div class="tabs" id="menu-tabs" role="tablist" aria-label="Menu categories"></div>
+        </div>
+      </div>
+
+      <section class="section" style="padding-top:2rem">
+        <div class="container">
+          <div class="flex-wrap-gap" style="justify-content:space-between;align-items:center">
+            <p class="muted" id="menu-count" aria-live="polite"></p>
+            <p class="muted" style="font-size:.85rem">
+              <span class="badge badge--veg">Pure Veg</span> entire menu ·
+              <span class="badge badge--jain">Jain</span> no onion/garlic/root-veg version on request ·
+              <span class="badge badge--chef">Chef's Special</span> signature counters
+            </p>
+          </div>
+          <div class="notice mt-2">Package rules from the menu book: a menu plan can include a maximum of 3 chaat items; live counters such as pizza, pasta and Chinese are served along with the main course; items beyond your package are charged separately. Jain/Swaminarayan versions are confirmed at the time of booking.</div>
+          <div id="menu-list"></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div><h2>Shortlisted your favourites?</h2><p>Send us your list on WhatsApp and we'll map it to the right package for your guest count.</p></div>
+          <div class="actions">
+            <a class="btn btn--wa" data-wa="Namaste! Here are the dishes I'd like for my event: " href="#"><span data-icon="wa"></span>Send my menu</a>
+            <a class="btn btn--ghost-light" href="./packages.html#estimator">Estimate cost</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="./assets/js/menu-data.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

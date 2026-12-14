@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact &amp; Event Booking | Raddha Caterers, Rudhnathpura Road, Surat</title>
+  <meta name="description" content="Book Raddha Caterers for your Surat event. Call +91 98257 11701 / +91 70162 88161, WhatsApp, or email radhacaterers1@gmail.com. G2, Jay Swaminarayan Apt, Rudhnathpura Road, Surat 395003." />
+  <meta name="theme-color" content="#4a0b0e" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact Raddha Caterers, Surat" />
+  <meta property="og:description" content="Send an event inquiry on WhatsApp in one click." />
+  <meta property="og:image" content="./assets/images/og-image.jpg" />
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero" style="--bg:url('./assets/images/food/buffet-live-counter.jpg')">
+      <div class="container">
+        <div class="crumbs"><a href="./index.html">Home</a> / Contact</div>
+        <h1>Let's plan your <em>celebration</em></h1>
+        <p>Tell us your date and guest count — we'll come back with a menu and quote.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- DETAILS -->
+        <div class="reveal">
+          <div class="card card-body">
+            <img src="./assets/images/logo-full.png" alt="Raddha Caterers — Your Trust Is Our Symbol" style="width:220px" loading="lazy" />
+            <ul class="info-list mt-3">
+              <li><span class="ic" data-icon="pin"></span><div><b>Kitchen &amp; office</b>G2, Jay Swaminarayan Apt,<br />Swaminarayan ni chal, Rudhnathpura Road,<br />Surat – 395003, Gujarat</div></li>
+              <li><span class="ic" data-icon="phone"></span><div><b>Call</b><a data-tel="0" href="#"></a><br /><a data-tel="1" href="#"></a></div></li>
+              <li><span class="ic" data-icon="wa"></span><div><b>WhatsApp</b><a data-wa="Namaste Raddha Caterers! I'd like to enquire about catering." href="#">+91 98257 11701</a></div></li>
+              <li><span class="ic" data-icon="mail"></span><div><b>Email</b><a href="mailto:radhacaterers1@gmail.com">radhacaterers1@gmail.com</a></div></li>
+              <li><span class="ic" data-icon="globe"></span><div><b>Website</b><a href="https://www.raddhacaterers.com" rel="noopener">www.raddhacaterers.com</a></div></li>
+              <li><span class="ic" data-icon="clock"></span><div><b>Hours</b><span id="hours"></span></div></li>
+            </ul>
+            <div class="flex-wrap-gap mt-3">
+              <a class="btn btn--wa" data-wa="Namaste Raddha Caterers! I'd like to enquire about catering." href="#"><span data-icon="wa"></span>WhatsApp now</a>
+              <a class="btn btn--ghost" data-tel="0" href="#"><span data-icon="phone"></span>Call</a>
+            </div>
+          </div>
+
+          <div class="card card-body mt-3">
+            <h3 style="font-size:1.2rem">We serve all of Surat</h3>
+            <div class="zones mt-2">
+              <span class="zone">Vesu</span><span class="zone">Adajan</span><span class="zone">Piplod</span><span class="zone">Varachha</span><span class="zone">Katargam</span><span class="zone">Dumas Road</span><span class="zone">Athwa</span><span class="zone">Pal</span><span class="zone">Citylight</span><span class="zone">Ghod Dod Road</span><span class="zone">Udhna</span><span class="zone">Althan</span><span class="zone">Rander</span><span class="zone">Sarthana</span><span class="zone">Kamrej</span>
+            </div>
+            <p class="muted mt-2" style="font-size:.88rem">Outside Surat city? We travel — transport and staff stay are arranged by the host.</p>
+          </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="card card-body reveal" data-delay="1" id="inquiry">
+          <span class="eyebrow">Event inquiry</span>
+          <h2 class="section-title" style="font-size:clamp(1.7rem,3vw,2.3rem)">Check your <em>date</em></h2>
+          <p class="muted mt-1">Fill this in and press send — it opens WhatsApp with everything typed out. No sign-up, no waiting.</p>
+
+          <form id="inquiry-form" class="form-grid form-grid--2 mt-3" novalidate>
+            <div class="field">
+              <label for="f-name">Your name *</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required />
+              <span class="error"></span>
+            </div>
+            <div class="field">
+              <label for="f-phone">Mobile number *</label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="98XXX XXXXX" required />
+              <span class="error"></span>
+            </div>
+            <div class="field span-2">
+              <label for="f-email">Email (optional)</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" />
+              <span class="error"></span>
+            </div>
+            <div class="field">
+              <label for="f-event">Event type *</label>
+              <select id="f-event" name="event" required>
+                <option value="">Select…</option>
+                <option>Wedding / Reception</option>
+                <option>Engagement</option>
+                <option>Simant (Baby Shower)</option>
+                <option>Vastu (Housewarming)</option>
+                <option>Birthday / Anniversary</option>
+                <option>Corporate Event</option>
+                <option>Festive / Community</option>
+                <option>Other</option>
+              </select>
+              <span class="error"></span>
+            </div>
+            <div class="field">
+              <label for="f-date">Event date *</label>
+              <input id="f-date" name="date" type="date" required />
+              <span class="error"></span>
+            </div>
+            <div class="field">
+              <label for="f-meal">Meal</label>
+              <select id="f-meal" name="meal">
+                <option value="">Select…</option>
+                <option>Breakfast</option>
+                <option>Lunch</option>
+                <option>Dinner</option>
+                <option>Hi-tea / Snacks</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-guests">Guests (approx.) *</label>
+              <input id="f-guests" name="guests" type="number" min="10" step="1" inputmode="numeric" required />
+              <span class="error"></span>
+            </div>
+            <div class="field">
+              <label for="f-package">Package</label>
+              <select id="f-package" name="package">
+                <option value="">Not sure yet</option>
+                <option>Package 1</option>
+                <option>Package 2</option>
+                <option>Package 3</option>
+                <option>Package 4</option>
+                <option>Package 5</option>
+                <option>Package 6</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-diet">Preparation</label>
+              <select id="f-diet" name="diet">
+                <option value="">Regular pure veg</option>
+                <option>Jain</option>
+                <option>Swaminarayan</option>
+                <option>Partly Jain (separate counter)</option>
+                <option>Farali</option>
+              </select>
+            </div>
+            <div class="field span-2">
+              <label for="f-area">Venue / area</label>
+              <input id="f-area" name="area" type="text" placeholder="Party plot, hall or area — e.g. Vesu" />
+            </div>
+            <div class="field span-2">
+              <label for="f-msg">Menu wishes &amp; notes</label>
+              <textarea id="f-msg" name="message" placeholder="Favourite dishes, live counters, décor or entry ideas…"></textarea>
+            </div>
+            <div class="span-2 flex-wrap-gap">
+              <button class="btn btn--wa" type="submit"><span data-icon="wa"></span>Send Inquiry via WhatsApp</button>
+              <button class="btn btn--ghost" type="button" id="send-email"><span data-icon="mail"></span>Send by email</button>
+            </div>
+            <div class="span-2"><div class="form-status" id="form-status" role="status"></div></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" style="padding-top:3rem">
+      <div class="container">
+        <div class="map-wrap reveal">
+          <iframe id="map" title="Map: Raddha Caterers, Rudhnathpura Road, Surat" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="./assets/js/menu-data.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

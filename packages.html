@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catering Packages &amp; Price Estimator | ₹477–₹1,251 per plate | Raddha Caterers</title>
+  <meta name="description" content="Compare Raddha Caterers' six catering packages (₹477 to ₹1,251 per plate) and get an instant estimate for your Surat wedding or event — then send it on WhatsApp." />
+  <meta name="theme-color" content="#4a0b0e" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Packages &amp; Instant Estimate — Raddha Caterers" />
+  <meta property="og:description" content="Six packages from ₹477 per plate. Estimate your event in seconds." />
+  <meta property="og:image" content="./assets/images/og-image.jpg" />
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body data-page="packages">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero" style="--bg:url('./assets/images/food/buffet-live-counter.jpg')">
+      <div class="container">
+        <div class="crumbs"><a href="./index.html">Home</a> / Packages</div>
+        <h1>Packages built for <em>every guest list</em></h1>
+        <p>Six per-plate packages straight from our menu book. Choose the structure, then pick each dish from the full menu.</p>
+        <div class="flex-wrap-gap mt-2" style="justify-content:center">
+          <a class="btn btn--gold" href="#estimator"><span data-icon="calc"></span>Estimate my event</a>
+          <a class="btn btn--ghost-light" href="#compare">Compare side by side</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Choose your spread</span>
+          <h2 class="section-title">Six packages, <em>clearly counted</em></h2>
+          <p class="lead">Numbers show how many items of each course are included — you choose which ones from the <a href="./menus.html" style="color:var(--red)">menu</a>.</p>
+        </div>
+        <div class="pkg-grid" id="package-cards"></div>
+        <p class="muted text-center mt-3" style="font-size:.88rem">* Rates as printed in the Raddha Caterers menu book, per plate. Government taxes are charged extra on the final amount (bill compulsory). Please confirm current rates at the time of booking.</p>
+      </div>
+    </section>
+
+    <!-- COMPARISON TABLE -->
+    <section class="section section--paper" id="compare">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Side by side</span>
+          <h2 class="section-title">Compare <em>every course</em></h2>
+        </div>
+        <div class="table-wrap reveal"><table class="compare" id="package-table"><caption class="sr-only">Number of items per course in each package</caption></table></div>
+        <p class="muted mt-2" style="font-size:.85rem">✓ = included · — = not part of the package (can be added at extra cost). Package 3 includes mukhwas; the quantity is confirmed at booking.</p>
+      </div>
+    </section>
+
+    <!-- ESTIMATOR -->
+    <section class="section" id="estimator">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Instant estimate</span>
+          <h2 class="section-title">Plan your plate, <em>see your budget</em></h2>
+          <p class="lead">A quick food-cost estimate from published package rates. Add-ons are quoted separately — send it to us and we'll confirm the final quote.</p>
+        </div>
+
+        <div class="estimator">
+          <form class="card est-panel" id="estimator-form" onsubmit="return false">
+            <div class="form-grid">
+              <fieldset style="border:0;padding:0;margin:0">
+                <legend class="legend">1. Event type</legend>
+                <div class="choice-grid mt-1">
+                  <label class="choice"><input type="radio" name="event" value="Wedding / Reception" checked><span>Wedding / Reception</span></label>
+                  <label class="choice"><input type="radio" name="event" value="Engagement"><span>Engagement</span></label>
+                  <label class="choice"><input type="radio" name="event" value="Simant (Baby Shower)"><span>Simant</span></label>
+                  <label class="choice"><input type="radio" name="event" value="Vastu (Housewarming)"><span>Vastu</span></label>
+                  <label class="choice"><input type="radio" name="event" value="Birthday / Anniversary"><span>Birthday / Anniversary</span></label>
+                  <label class="choice"><input type="radio" name="event" value="Corporate Event"><span>Corporate</span></label>
+                  <label class="choice"><input type="radio" name="event" value="Festive / Community"><span>Festive / Community</span></label>
+                </div>
+              </fieldset>
+
+              <div class="form-grid form-grid--2">
+                <div class="field">
+                  <label for="est-date">Event date</label>
+                  <input id="est-date" name="date" type="date" />
+                </div>
+                <div class="field">
+                  <label for="est-meal">Meal</label>
+                  <select id="est-meal" name="meal">
+                    <option value="Dinner">Dinner (till 12:00 or max 4 hrs)</option>
+                    <option value="Lunch">Lunch (till 3:30 PM or max 3 hrs)</option>
+                    <option value="Breakfast">Breakfast (till 9:30 AM or max 2 hrs)</option>
+                  </select>
+                </div>
+                <div class="field span-2">
+                  <label for="est-area">Venue area in Surat</label>
+                  <input id="est-area" name="area" type="text" placeholder="e.g. Vesu, Adajan, Piplod, Varachha, Dumas Road" list="zones" />
+                  <datalist id="zones"><option value="Vesu"><option value="Adajan"><option value="Piplod"><option value="Varachha"><option value="Katargam"><option value="Dumas Road"><option value="Athwa"><option value="Pal"><option value="Citylight"><option value="Udhna"><option value="Althan"><option value="Outside Surat"></datalist>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="est-guests">2. Estimated guests</label>
+                <div class="range-row">
+                  <input id="est-guests" type="range" min="25" max="3000" step="25" value="300" aria-label="Guests slider" />
+                  <input id="est-guests-num" type="number" min="10" max="10000" value="300" aria-label="Guests" />
+                </div>
+                <span class="hint">Final billing is on the contracted count or actual attendance, whichever is higher.</span>
+              </div>
+
+              <fieldset style="border:0;padding:0;margin:0">
+                <legend class="legend">3. Package</legend>
+                <div class="choice-grid mt-1" id="est-packages"></div>
+              </fieldset>
+
+              <fieldset style="border:0;padding:0;margin:0">
+                <legend class="legend">4. Extra live counters <span class="muted" style="font-weight:500">(quoted separately)</span></legend>
+                <div class="choice-grid mt-1">
+                  <label class="choice"><input type="checkbox" name="addons" value="South Indian"><span>South Indian</span></label>
+                  <label class="choice"><input type="checkbox" name="addons" value="Chinese"><span>Chinese</span></label>
+                  <label class="choice"><input type="checkbox" name="addons" value="Italian"><span>Italian</span></label>
+                  <label class="choice"><input type="checkbox" name="addons" value="Pizza"><span>Pizza</span></label>
+                  <label class="choice"><input type="checkbox" name="addons" value="Mexican"><span>Mexican</span></label>
+                  <label class="choice"><input type="checkbox" name="addons" value="Continental"><span>Continental</span></label>
+                  <label class="choice"><input type="checkbox" name="addons" value="Sp. Live Counter"><span>Chef's Sp. Counter</span></label>
+                  <label class="choice"><input type="checkbox" name="addons" value="Saurashtra Special"><span>Saurashtra Special</span></label>
+                  <label class="choice"><input type="checkbox" name="addons" value="Rajasthani"><span>Rajasthani</span></label>
+                  <label class="choice"><input type="checkbox" name="addons" value="Live Sweets (Jalebi/Thabdi)"><span>Live Sweets</span></label>
+                  <label class="choice"><input type="checkbox" name="addons" value="Dessert (Waffle / Sundae)"><span>Waffle &amp; Sundae</span></label>
+                  <label class="choice"><input type="checkbox" name="addons" value="Moving Starters"><span>Moving Starters</span></label>
+                </div>
+              </fieldset>
+
+              <fieldset style="border:0;padding:0;margin:0">
+                <legend class="legend">5. Extras <span class="muted" style="font-weight:500">(charged separately)</span></legend>
+                <div class="choice-grid mt-1">
+                  <label class="choice"><input type="checkbox" name="extras" value="Jain / Swaminarayan preparation"><span>Jain / Swaminarayan</span></label>
+                  <label class="choice"><input type="checkbox" name="extras" value="Packaged / mineral water bottles"><span>Packaged water</span></label>
+                  <label class="choice"><input type="checkbox" name="extras" value="Executive staff (PRO, hostess, Bombay boys, water servers)"><span>Executive staff</span></label>
+                  <label class="choice"><input type="checkbox" name="extras" value="Seating arrangement"><span>Seating arrangement</span></label>
+                  <label class="choice"><input type="checkbox" name="extras" value="Counter display"><span>Counter display</span></label>
+                  <label class="choice"><input type="checkbox" name="extras" value="Theme décor & special entry"><span>Theme décor &amp; entry</span></label>
+                </div>
+              </fieldset>
+            </div>
+          </form>
+
+          <aside class="card est-panel est-summary" aria-live="polite">
+            <span class="eyebrow" style="color:var(--gold-soft)">Your estimate</span>
+            <div class="est-total" id="sum-total">₹0</div>
+            <small>Food cost = guests × package rate · before taxes &amp; add-ons</small>
+            <div class="mt-3">
+              <div class="row"><span>Event</span><span id="sum-event">—</span></div>
+              <div class="row"><span>Meal</span><span id="sum-meal">—</span></div>
+              <div class="row"><span>Package</span><span id="sum-pkg">—</span></div>
+              <div class="row"><span>Guests</span><span id="sum-guests">—</span></div>
+              <div class="row"><span>Extra counters</span><span id="sum-addons">—</span></div>
+              <div class="row"><span>Extras</span><span id="sum-extras">—</span></div>
+            </div>
+            <h3 class="mt-3" style="font-size:1.1rem">Payment schedule</h3>
+            <div class="row"><span>25% advance at booking</span><span id="pay-1">—</span></div>
+            <div class="row"><span>50% ten days before</span><span id="pay-2">—</span></div>
+            <div class="row"><span>Balance within 7 days after</span><span id="pay-3">—</span></div>
+            <div class="form-grid mt-3">
+              <a class="btn btn--wa btn--block" id="est-wa" href="#" target="_blank" rel="noopener"><span data-icon="wa"></span>Send estimate on WhatsApp</a>
+              <a class="btn btn--gold btn--block" id="est-form-link" href="./contact.html#inquiry">Continue to inquiry form</a>
+            </div>
+            <p class="mt-2" style="font-size:.8rem;color:#d9c3a3">Indicative only. Plates beyond the contracted number are charged at 20% over the agreed rate. Taxes extra.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGE NOTES -->
+    <section class="section section--paper">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Good to know</span>
+          <h2 class="section-title">Package <em>fine print</em>, in plain words</h2>
+        </div>
+        <div class="grid-cards">
+          <div class="card card-body reveal"><h3>Chaat limit</h3><p>A menu plan can include up to 3 chaat items.</p></div>
+          <div class="card card-body reveal" data-delay="1"><h3>Live counters</h3><p>Pizza, pasta, Chinese and other live counters are served along with the main course.</p></div>
+          <div class="card card-body reveal" data-delay="2"><h3>Extra items</h3><p>Anything beyond your package is charged separately. Water: 20 L jars included; bottles extra.</p></div>
+          <div class="card card-body reveal" data-delay="3"><h3>Changes</h3><p>Menu or guest-count changes must be given in writing at least 10 days before the function.</p></div>
+        </div>
+        <p class="text-center mt-4"><a class="btn btn--ghost" href="./rules.html">All terms &amp; payment conditions</a></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="./assets/js/menu-data.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

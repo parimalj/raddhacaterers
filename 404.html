@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page not found | Raddha Caterers</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <main class="section" style="min-height:100vh;display:grid;place-items:center;text-align:center">
+    <div class="container" style="display:grid;justify-items:center;gap:1rem">
+      <img src="./assets/images/logo-full.png" alt="Raddha Caterers" style="width:240px" />
+      <img class="kalash" src="./assets/images/motif-kalash.png" alt="" aria-hidden="true" />
+      <h1 class="section-title">This plate is <em>empty</em>.</h1>
+      <p class="lead">The page you're looking for has moved or doesn't exist. Let's get you back to the feast.</p>
+      <p class="flex-wrap-gap" style="justify-content:center">
+        <a class="btn" href="./index.html">Go to home</a>
+        <a class="btn btn--ghost" href="./menus.html">See menus</a>
+      </p>
+    </div>
+  </main>
+  <script>
+    /* On GitHub Pages project sites, 404.html is served from the repo root: fix relative asset paths. */
+    (function () {
+      var parts = location.pathname.split("/").filter(Boolean);
+      if (location.hostname.endsWith("github.io") && parts.length > 1) {
+        var base = "/" + parts[0] + "/";
+        document.querySelectorAll("[src^='./'],[href^='./']").forEach(function (el) {
+          var attr = el.hasAttribute("src") ? "src" : "href";
+          el.setAttribute(attr, base + el.getAttribute(attr).slice(2));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery | Food, Buffets &amp; Live Counters | Raddha Caterers Surat</title>
+  <meta name="description" content="Photos and videos of Raddha Caterers' buffets, live counters, signature Gujarati, Kathiyawadi and Punjabi dishes, chaat and sweets." />
+  <meta name="theme-color" content="#4a0b0e" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Gallery — Raddha Caterers, Surat" />
+  <meta property="og:description" content="Buffets, live counters and signature dishes." />
+  <meta property="og:image" content="./assets/images/og-image.jpg" />
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body data-page="gallery">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero" style="--bg:url('./assets/images/food/buffet-live-counter.jpg')">
+      <div class="container">
+        <div class="crumbs"><a href="./index.html">Home</a> / Gallery</div>
+        <h1>A feast for <em>the eyes</em></h1>
+        <p>Buffet set-ups, live counters and the dishes Surat keeps coming back for.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter photos">
+          <button class="filter-pill" type="button" data-gfilter="all" aria-pressed="true">All</button>
+          <button class="filter-pill" type="button" data-gfilter="buffet" aria-pressed="false">Buffet Set-ups</button>
+          <button class="filter-pill" type="button" data-gfilter="live" aria-pressed="false">Live Counters</button>
+          <button class="filter-pill" type="button" data-gfilter="dishes" aria-pressed="false">Signature Dishes</button>
+          <button class="filter-pill" type="button" data-gfilter="sweets" aria-pressed="false">Sweets</button>
+        </div>
+
+        <!-- To add a photo: copy one <button class="g-item"> block, set data-cat (buffet / live / dishes / sweets) and the image path. -->
+        <div class="masonry" id="gallery-grid">
+          <button class="g-item" type="button" data-cat="buffet live"><img src="./assets/images/food/buffet-live-counter.jpg" alt="Live counter buffet with steamers and takeaway boxes" loading="lazy" /><figcaption>Live counter buffet set-up</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/paneer-tikka.jpg" alt="Paneer tikka skewers with mint chutney" loading="lazy" /><figcaption>Paneer tikka starters</figcaption></button>
+          <button class="g-item" type="button" data-cat="live"><img src="./assets/images/food/pani-puri.jpg" alt="Pani puri with green pani" loading="lazy" /><figcaption>Pani puri — chaat counter</figcaption></button>
+          <button class="g-item" type="button" data-cat="sweets"><img src="./assets/images/food/kesar-ladoo.jpg" alt="Ladoo in a silver bowl" loading="lazy" /><figcaption>Desi mithai — ladoo</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/surti-undhiyu.jpg" alt="Surti undhiyu" loading="lazy" /><figcaption>Surti undhiyu</figcaption></button>
+          <button class="g-item" type="button" data-cat="live"><img src="./assets/images/food/pizza.jpg" alt="Cheesy pizza slice being lifted" loading="lazy" /><figcaption>Live pizza counter</figcaption></button>
+          <button class="g-item" type="button" data-cat="buffet"><img src="./assets/images/food/welcome-drinks.jpg" alt="Assorted welcome drinks and mocktails" loading="lazy" /><figcaption>Welcome drinks &amp; mocktails</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/paneer-butter-masala.jpg" alt="Paneer butter masala" loading="lazy" /><figcaption>Paneer butter masala</figcaption></button>
+          <button class="g-item" type="button" data-cat="live"><img src="./assets/images/food/basket-chaat.jpg" alt="Basket chaat" loading="lazy" /><figcaption>Basket chaat</figcaption></button>
+          <button class="g-item" type="button" data-cat="sweets"><img src="./assets/images/food/rasmalai.jpg" alt="Rasmalai with rose petals" loading="lazy" /><figcaption>Kesar pista rasmalai</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/bajri-rotla.jpg" alt="Bajri rotla with green chilli" loading="lazy" /><figcaption>Kathiyawadi bajri rotla</figcaption></button>
+          <button class="g-item" type="button" data-cat="live"><img src="./assets/images/food/idli-vada-sambhar.jpg" alt="Idli, medu vada and sambhar" loading="lazy" /><figcaption>South Indian live counter</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/kathiyawadi-sabji.jpg" alt="Ringan nu bhadthu" loading="lazy" /><figcaption>Safed ringan nu bhadthu</figcaption></button>
+          <button class="g-item" type="button" data-cat="live"><img src="./assets/images/food/hakka-noodles.jpg" alt="Noodles in a bowl" loading="lazy" /><figcaption>Chinese live counter</figcaption></button>
+          <button class="g-item" type="button" data-cat="sweets"><img src="./assets/images/food/jalebi-rabdi.jpg" alt="Jalebi and shrikhand" loading="lazy" /><figcaption>Live sweets</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/dal-bati.jpg" alt="Rajasthani dal bati" loading="lazy" /><figcaption>Rajasthani dal bati</figcaption></button>
+          <button class="g-item" type="button" data-cat="live"><img src="./assets/images/food/tacos.jpg" alt="Mexican tacos" loading="lazy" /><figcaption>Mexican tacos</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/samosa-dhokla.jpg" alt="Samosa and khaman dhokla" loading="lazy" /><figcaption>Farsan — samosa &amp; dhokla</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/veg-kabab-starters.jpg" alt="Hara bhara kabab with cashew" loading="lazy" /><figcaption>Harabhara kabab</figcaption></button>
+          <button class="g-item" type="button" data-cat="sweets"><img src="./assets/images/food/dryfruit-rabdi.jpg" alt="Dry fruit rabdi" loading="lazy" /><figcaption>Dry fruit rabdi</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/masala-baby-potato.jpg" alt="Tava baby potato" loading="lazy" /><figcaption>Tava baby potato</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/naan-basket.jpg" alt="Naan basket" loading="lazy" /><figcaption>Tandoori breads</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/garden-salad.jpg" alt="Garden salad" loading="lazy" /><figcaption>Salad counter</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/tomato-soup.jpg" alt="Tomato soup with croutons" loading="lazy" /><figcaption>Cream of tomato soup</figcaption></button>
+          <button class="g-item" type="button" data-cat="live"><img src="./assets/images/food/katori-chaat.jpg" alt="Katori chaat" loading="lazy" /><figcaption>Katori chaat</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/vada-pav.jpg" alt="Vada pav" loading="lazy" /><figcaption>Vada pav — snacks</figcaption></button>
+          <button class="g-item" type="button" data-cat="dishes"><img src="./assets/images/food/puri-bhaji.jpg" alt="Puri with bhaji" loading="lazy" /><figcaption>Puri &amp; bhaji</figcaption></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="videos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Event videos</span>
+          <h2 class="section-title">See the <em>counters come alive</em></h2>
+          <p class="lead">Live set-ups and food presentation from our events.</p>
+        </div>
+        <div class="video-grid" id="video-grid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div><h2>Like what you see?</h2><p>Let's put these counters at your function.</p></div>
+          <div class="actions">
+            <a class="btn btn--gold" href="./packages.html#estimator">Get an estimate</a>
+            <a class="btn btn--wa" data-wa="Namaste! I saw your gallery and want to discuss my event." href="#"><span data-icon="wa"></span>WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+    <button class="lb-btn lb-close" type="button" aria-label="Close">×</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+    <button class="lb-btn lb-next" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <div id="site-footer"></div>
+  <script src="./assets/js/menu-data.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>
